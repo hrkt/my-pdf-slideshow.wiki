@@ -13,3 +13,7 @@
 options for navigator.serviceWorker.register are desribed in 
 
 - 'none' : https://developers.google.com/web/updates/2019/09/fresher-sw
+
+### updating
+
+- [Handling Service Worker updates – how to keep the app updated and stay sane](https://whatwebcando.today/articles/handling-service-worker-updates/)
