@@ -1,1 +1,19 @@
-Welcome to the my-pdf-slideshow wiki!
+# Dev
+
+## Service Worker
+
+### API
+
+- MDN: https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
+
+- Google Web Fundamentals: https://developers.google.com/web/fundamentals/primers/service-workers
+
+### option
+
+options for navigator.serviceWorker.register are desribed in 
+
+- 'none' : https://developers.google.com/web/updates/2019/09/fresher-sw
+
+### updating
+
+- [Handling Service Worker updates – how to keep the app updated and stay sane](https://whatwebcando.today/articles/handling-service-worker-updates/)
