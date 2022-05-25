@@ -17,3 +17,21 @@ options for navigator.serviceWorker.register are desribed in
 ### updating
 
 - [Handling Service Worker updates – how to keep the app updated and stay sane](https://whatwebcando.today/articles/handling-service-worker-updates/)
+
+## Test
+
+### Cypress
+
+#### tips
+
+- cypress/index.js
+ 
+```json
+{
+	"type": "commonjs"
+}
+```
+
+#### settings
+
+- [cypress.json](https://docs.cypress.io/guides/references/configuration#cypress-json)
