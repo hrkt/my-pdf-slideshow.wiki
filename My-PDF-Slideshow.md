@@ -32,6 +32,26 @@ options for navigator.serviceWorker.register are desribed in
 }
 ```
 
+#### eslint
+
+- use [plugin](https://github.com/cypress-io/eslint-plugin-cypress)
+
+- add lines to eslint.json
+
+```
+  "env": {
+    "cypress/globals": true
+  },
+```
+
+```
+  "plugins": [
+    "cypress"
+  ]
+```
+
+```
+
 #### settings
 
 - [cypress.json](https://docs.cypress.io/guides/references/configuration#cypress-json)
