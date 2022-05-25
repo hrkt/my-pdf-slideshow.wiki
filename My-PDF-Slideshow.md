@@ -50,8 +50,9 @@ options for navigator.serviceWorker.register are desribed in
   ]
 ```
 
-```
+
 
 #### settings
 
 - [cypress.json](https://docs.cypress.io/guides/references/configuration#cypress-json)
+
